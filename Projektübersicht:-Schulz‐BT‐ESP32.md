@@ -1,0 +1,1 @@
+Dieses Projekt nutzt einen ESP32 (Lolin32 Lite), um serielle Kommunikation und BLE (Bluetooth Low Energy) zu kombinieren. Der ESP32 kann serielle Daten empfangen und über BLE an ein verbundenes Gerät weiterleiten. Es werden mehrere LEDs zur Anzeige des Status verwendet.
