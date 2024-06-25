@@ -1,0 +1,26 @@
+= Hardware-Dokumentation
+
+== Schaltplan der Platine
+
+Der Schaltplan der Platine ist unten dargestellt. Die Datei ist in mehreren Formaten verfügbar:
+
+- link:schematics/circuit-diagram.pdf[PDF Version]
+- link:schematics/circuit-diagram.png[PNG Version]
+- link:schematics/circuit-diagram.svg[SVG Version]
+
+=== Schaltplan anzeigen
+
+image::schematics/circuit-diagram.png[Schaltplan der Platine]
+
+== PCB-Design
+
+Das PCB-Design der Platine ist ebenfalls verfügbar. Die Datei ist in mehreren Formaten verfügbar:
+
+- link:pcb/pcb-design.zip[Gerber Files (ZIP)]
+- link:pcb/pcb-design.pdf[PDF Version]
+- link:pcb/pcb-design.png[PNG Version]
+- link:pcb/pcb-design.svg[SVG Version]
+
+=== PCB-Design anzeigen
+
+image::pcb/pcb-design.png[PCB-Design]
